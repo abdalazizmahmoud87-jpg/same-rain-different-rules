@@ -1,0 +1,25 @@
+Code,Alternative,Pond storage (cf),"Capital (2026$, St. Louis)",O&M PV 30 yr 3%,Land (sf),Land @ $150k/ac,Life-cycle cost,vs least-cost gray
+MSD 2027 draft (CN credit allowed),G1 micropool ED pond (WQv in ED),61146,507302,264622,22882,78793,850716,+0.0%
+MSD 2027 draft (CN credit allowed),M2 bioretention (WQv),54935,804591,474762,31578,108738,1388091,+63.2%
+MSD 2027 draft (CN credit allowed),M3 porous asphalt (WQv),54108,568918,384702,20929,72070,1025690,+20.6%
+MSD 2027 draft (CN credit allowed),M4 green roof (+ pond/device for rest),58537,1194230,1827067,22163,76318,3097615,+264.1%
+MSD 2027 draft (CN credit allowed),M5 amended soils (+ pond/device),59743,514456,264622,22491,77449,856526,+0.7%
+MSD 2027 draft (CN credit allowed),M6 amended soils + porous asphalt,52702,576049,384702,20545,70748,1031499,+21.3%
+MSD 2027 draft (no credit),G1 micropool ED pond (WQv in ED),61146,507302,264622,22882,78793,850716,+0.0%
+MSD 2027 draft (no credit),M2 bioretention (WQv),61146,856118,474762,33299,114665,1445545,+69.9%
+MSD 2027 draft (no credit),M3 porous asphalt (WQv),61146,627313,384702,22882,78793,1090808,+28.2%
+MSD 2027 draft (no credit),M4 green roof (+ pond/device for rest),61146,1215878,1827067,22882,78793,3121738,+267.0%
+MSD 2027 draft (no credit),M5 amended soils (+ pond/device),59743,514456,264622,22491,77449,856526,+0.7%
+MSD 2027 draft (no credit),M6 amended soils + porous asphalt,59743,634467,384702,22491,77449,1096618,+28.9%
+Edwardsville,EDW gray: dry pond,37788,313507,264622,16260,55993,634122,+0.0%
+Edwardsville,EDW + bioretention (WQv),37788,662323,474762,26677,91864,1228950,+93.8%
+Edwardsville,EDW + porous asphalt (WQv),37788,433519,384702,16260,55993,874214,+37.9%
+Edwardsville + hypothetical volume credit,EDW gray: dry pond,37788,313507,264622,16260,55993,634122,+0.0%
+Edwardsville + hypothetical volume credit,EDW + bioretention (WQv),35788,645732,474762,26088,89833,1210328,+90.9%
+Edwardsville + hypothetical volume credit,EDW + porous asphalt (WQv),35435,414003,384702,15564,53593,852298,+34.4%
+Madison Co.,MAD gray: dry pond,26899,223167,264622,12962,44636,532425,+0.0%
+Madison Co.,MAD + bioretention (WQv),26899,571983,474762,23379,80507,1127253,+111.7%
+Madison Co.,MAD + porous asphalt (WQv),26899,343178,384702,12962,44636,772516,+45.1%
+Madison Co. + hypothetical volume credit,MAD gray: dry pond,26899,223167,264622,12962,44636,532425,+0.0%
+Madison Co. + hypothetical volume credit,MAD + bioretention (WQv),25049,556633,474762,22794,78493,1109889,+108.5%
+Madison Co. + hypothetical volume credit,MAD + porous asphalt (WQv),24790,325683,384702,12296,42341,752726,+41.4%

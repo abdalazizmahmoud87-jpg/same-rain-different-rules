@@ -1,0 +1,7 @@
+{
+ "Rate-only, native soils (=Edwardsville, 1.5in min)": 37842.19896452194,
+ "Rate-only + MSD HSG-D soil rule": 38970.428599421546,
+ "Rate-only + CPv (native soils)": 59743.126365264805,
+ "Full MSD (HSG-D + CPv)": 61146.031269387895,
+ "Rate-only + wet AMC (=Madison, 1.5in min)": 27133.17523462654
+}

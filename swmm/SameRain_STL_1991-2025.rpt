@@ -1,0 +1,246 @@
+
+  EPA STORM WATER MANAGEMENT MODEL - VERSION 5.2 (Build 5.2.4)
+  PYSWMM TOOLKIT API - VERSION v1.0 (2026-02-26)
+  ------------------------------------------------------------
+
+  Same Rain, Different Rules - continuous simulation (GI scenarios) 
+  
+  ****************
+  Analysis Options
+  ****************
+  Flow Units ............... CFS
+  Process Models:
+    Rainfall/Runoff ........ YES
+    RDII ................... NO
+    Snowmelt ............... NO
+    Groundwater ............ NO
+    Flow Routing ........... YES
+    Ponding Allowed ........ NO
+    Water Quality .......... NO
+  Infiltration Method ...... CURVE_NUMBER
+  Flow Routing Method ...... KINWAVE
+  Starting Date ............ 01/01/1991 00:00:00
+  Ending Date .............. 12/31/2025 23:59:00
+  Antecedent Dry Days ...... 0.0
+  Report Time Step ......... 00:05:00
+  Wet Time Step ............ 00:01:00
+  Dry Time Step ............ 01:00:00
+  Routing Time Step ........ 30.00 sec
+  
+  
+  *********************
+  Rainfall File Summary
+  *********************
+  Station    First        Last         Recording   Periods    Periods    Periods
+  ID         Date         Date         Frequency  w/Precip    Missing    Malfunc.
+  -------------------------------------------------------------------------------
+  STL        01/05/1991   12/29/2025      60 min     37100          0          0
+
+  
+  
+  **************************        Volume         Depth
+  Runoff Quantity Continuity     acre-feet        inches
+  **************************     ---------       -------
+  Total Precipitation ......      5303.625      1414.300
+  Evaporation Loss .........       595.112       158.697
+  Infiltration Loss ........      2199.543       586.545
+  Surface Runoff ...........      1888.353       503.561
+  LID Drainage .............       620.899       165.573
+  Final Storage ............         0.000         0.000
+  Continuity Error (%) .....        -0.005
+  
+  
+  **************************        Volume        Volume
+  Flow Routing Continuity        acre-feet      10^6 gal
+  **************************     ---------     ---------
+  Dry Weather Inflow .......         0.000         0.000
+  Wet Weather Inflow .......      2509.252       817.677
+  Groundwater Inflow .......         0.000         0.000
+  RDII Inflow ..............         0.000         0.000
+  External Inflow ..........         0.000         0.000
+  External Outflow .........      2509.041       817.609
+  Flooding Loss ............         0.000         0.000
+  Evaporation Loss .........         0.000         0.000
+  Exfiltration Loss ........         0.000         0.000
+  Initial Stored Volume ....         0.000         0.000
+  Final Stored Volume ......         0.000         0.000
+  Continuity Error (%) .....         0.008
+  
+  
+  ********************************
+  Highest Flow Instability Indexes
+  ********************************
+  All links are stable.
+  
+  
+  *************************
+  Routing Time Step Summary
+  *************************
+  Minimum Time Step           :    30.00 sec
+  Average Time Step           :    30.00 sec
+  Maximum Time Step           :    30.00 sec
+  % of Time in Steady State   :     0.00
+  Average Iterations per Step :     1.00
+  % of Steps Not Converging   :     0.00
+  
+  
+  ***************************
+  Subcatchment Runoff Summary
+  ***************************
+  
+  ------------------------------------------------------------------------------------------------------------------------------
+                            Total      Total      Total      Total     Imperv       Perv      Total       Total     Peak  Runoff
+                           Precip      Runon       Evap      Infil     Runoff     Runoff     Runoff      Runoff   Runoff   Coeff
+  Subcatchment                 in         in         in         in         in         in         in    10^6 gal      CFS
+  ------------------------------------------------------------------------------------------------------------------------------
+  S_PRE                   1414.30       0.00     143.90    1127.00       0.00     143.42     143.42       19.47     9.46   0.101
+  S_NONE                  1414.30       0.00     202.73     161.58    1019.15      30.93    1050.08      142.57    11.22   0.742
+  S_EDW                   1414.30       0.00     202.73     161.58    1019.15      30.93    1050.08      142.57    11.22   0.742
+  S_MAD                   1414.30       0.00     202.73     161.58    1019.15      30.93    1050.08      142.57    11.22   0.742
+  S_MSD                   1414.30       0.00     202.73     161.58    1019.15      30.93    1050.08      142.57    11.22   0.742
+  S_EDW_PP                1414.30       0.00     118.36     876.39     402.15      30.92     419.62       56.97    10.97   0.297
+  S_MAD_PP                1414.30       0.00     118.36     876.39     402.15      30.92     419.62       56.97    10.97   0.297
+  S_MSD_PP                1414.30       0.00     118.36     876.39     402.15      30.92     419.62       56.97    10.97   0.297
+  S_PP_ONLY               1414.30       0.00     118.36     876.39     402.15      30.92     419.62       56.97    10.97   0.297
+  
+
+  ***********************
+  LID Performance Summary
+  ***********************
+
+  --------------------------------------------------------------------------------------------------------------------
+                                         Total      Evap     Infil   Surface    Drain    Initial     Final  Continuity
+                                        Inflow      Loss      Loss   Outflow   Outflow   Storage   Storage       Error
+  Subcatchment      LID Control             in        in        in        in        in        in        in           %
+  --------------------------------------------------------------------------------------------------------------------
+  S_EDW_PP          PP                 2192.68     56.75   1383.58     31.27    721.07      0.00      0.00        0.00
+  S_MAD_PP          PP                 2192.68     56.75   1383.58     31.27    721.07      0.00      0.00        0.00
+  S_MSD_PP          PP                 2192.68     56.75   1383.58     31.27    721.07      0.00      0.00        0.00
+  S_PP_ONLY         PP                 2192.68     56.75   1383.58     31.27    721.07      0.00      0.00        0.00
+  
+  ******************
+  Node Depth Summary
+  ******************
+  
+  ---------------------------------------------------------------------------------
+                                 Average  Maximum  Maximum  Time of Max    Reported
+                                   Depth    Depth      HGL   Occurrence   Max Depth
+  Node                 Type         Feet     Feet     Feet  days hr:min        Feet
+  ---------------------------------------------------------------------------------
+  O_PRE                OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_NONE               OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_EDW                OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_MAD                OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_MSD                OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_EDW_PP             OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_MAD_PP             OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_MSD_PP             OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  O_PP_ONLY            OUTFALL      0.00     0.00     0.00     0  00:00        0.00
+  P_EDW                STORAGE      0.01     3.63    13.63  11529  05:00        3.63
+  P_MAD                STORAGE      0.01     2.72    12.72  11529  05:00        2.72
+  P_MSD                STORAGE      0.11     4.04    14.04  11529  05:00        4.04
+  P_EDW_PP             STORAGE      0.01     3.60    13.60  11529  05:00        3.60
+  P_MAD_PP             STORAGE      0.00     2.64    12.64  11529  05:00        2.64
+  P_MSD_PP             STORAGE      0.05     3.91    13.91  11529  05:00        3.91
+  
+  
+  *******************
+  Node Inflow Summary
+  *******************
+  
+  -------------------------------------------------------------------------------------------------
+                                  Maximum  Maximum                  Lateral       Total        Flow
+                                  Lateral    Total  Time of Max      Inflow      Inflow     Balance
+                                   Inflow   Inflow   Occurrence      Volume      Volume       Error
+  Node                 Type           CFS      CFS  days hr:min    10^6 gal    10^6 gal     Percent
+  -------------------------------------------------------------------------------------------------
+  O_PRE                OUTFALL       9.46     9.46  11529  05:00        19.5        19.5       0.000
+  O_NONE               OUTFALL      11.22    11.22  11537  23:00         143         143       0.000
+  O_EDW                OUTFALL       0.00    10.84  11529  05:00           0         143       0.000
+  O_MAD                OUTFALL       0.00    10.63  11529  05:00           0         143       0.000
+  O_MSD                OUTFALL       0.00    10.84  11529  05:00           0         143       0.000
+  O_EDW_PP             OUTFALL       0.00    10.56  11529  05:00           0          57       0.000
+  O_MAD_PP             OUTFALL       0.00    10.36  11529  05:00           0          57       0.000
+  O_MSD_PP             OUTFALL       0.00    10.58  11529  05:00           0          57       0.000
+  O_PP_ONLY            OUTFALL      10.97    10.97  11537  22:59          57          57       0.000
+  P_EDW                STORAGE      11.22    11.22  11537  23:00         143         143       0.023
+  P_MAD                STORAGE      11.22    11.22  11537  23:00         143         143       0.019
+  P_MSD                STORAGE      11.22    11.22  11537  23:00         143         143       0.003
+  P_EDW_PP             STORAGE      10.97    10.97  11537  22:59          57          57       0.005
+  P_MAD_PP             STORAGE      10.97    10.97  11537  22:59          57          57       0.003
+  P_MSD_PP             STORAGE      10.97    10.97  11537  22:59          57          57       0.001
+  
+  
+  *********************
+  Node Flooding Summary
+  *********************
+  
+  No nodes were flooded.
+  
+  
+  **********************
+  Storage Volume Summary
+  **********************
+  
+  ------------------------------------------------------------------------------------------------
+                         Average    Avg   Evap  Exfil     Maximum    Max    Time of Max    Maximum
+                          Volume   Pcnt   Pcnt   Pcnt      Volume   Pcnt     Occurrence    Outflow
+  Storage Unit          1000 ft³   Full   Loss   Loss    1000 ft³   Full    days hr:min        CFS
+  ------------------------------------------------------------------------------------------------
+  P_EDW                    0.071    0.1    0.0    0.0      24.802   40.7    11529  05:00      10.84
+  P_MAD                    0.032    0.1    0.0    0.0      11.934   26.8    11529  05:00      10.63
+  P_MSD                    1.028    1.1    0.0    0.0      46.762   48.9    11529  05:00      10.84
+  P_EDW_PP                 0.035    0.1    0.0    0.0      24.541   40.3    11529  05:00      10.56
+  P_MAD_PP                 0.016    0.0    0.0    0.0      11.487   25.8    11529  05:00      10.36
+  P_MSD_PP                 0.386    0.5    0.0    0.0      39.534   46.4    11529  05:00      10.58
+  
+  
+  ***********************
+  Outfall Loading Summary
+  ***********************
+  
+  -----------------------------------------------------------
+                         Flow       Avg       Max       Total
+                         Freq      Flow      Flow      Volume
+  Outfall Node           Pcnt       CFS       CFS    10^6 gal
+  -----------------------------------------------------------
+  O_PRE                  0.89      0.26      9.46      19.471
+  O_NONE                 7.33      0.24     11.22     142.566
+  O_EDW                 15.85      0.11     10.84     142.533
+  O_MAD                 11.16      0.15     10.63     142.539
+  O_MSD                 46.40      0.04     10.84     142.562
+  O_EDW_PP               9.37      0.07     10.56      56.968
+  O_MAD_PP               6.34      0.11     10.36      56.969
+  O_MSD_PP              28.55      0.02     10.58      56.970
+  O_PP_ONLY              3.50      0.20     10.97      56.970
+  -----------------------------------------------------------
+  System                14.38      1.20     94.80     817.548
+  
+  
+  ********************
+  Link Flow Summary
+  ********************
+  
+  -----------------------------------------------------------------------------
+                                 Maximum  Time of Max   Maximum    Max/    Max/
+                                  |Flow|   Occurrence   |Veloc|    Full    Full
+  Link                 Type          CFS  days hr:min    ft/sec    Flow   Depth
+  -----------------------------------------------------------------------------
+  R_EDW                DUMMY       10.84  11529  05:00
+  R_MAD                DUMMY       10.63  11529  05:00
+  R_MSD                DUMMY       10.84  11529  05:00
+  R_EDW_PP             DUMMY       10.56  11529  05:00
+  R_MAD_PP             DUMMY       10.36  11529  05:00
+  R_MSD_PP             DUMMY       10.58  11529  05:00
+  
+  
+  *************************
+  Conduit Surcharge Summary
+  *************************
+  
+  No conduits were surcharged.
+  
+
+  Analysis begun on:  Fri Dec  4 06:04:02 2026
+  Analysis ended on:  Fri Dec  4 06:05:04 2026
+  Total elapsed time: 00:01:02
